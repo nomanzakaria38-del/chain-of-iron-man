@@ -1,0 +1,20 @@
+const T={en:{},ur:{n1:"ہوم",n2:"ہمارے بارے میں",n3:"سہولیات",n4:"ٹرینرز",n5:"پلانز",n6:"اوقات",n7:"رکنیت",n8:"رابطہ",demo:"ڈیمو پیش نظارہ – نمونہ مواد پر “نمونہ” لکھا ہے",h1:"اپنی طاقت بنائیں",hp:"بہترین ماحول، نئی مشینیں اور تجربہ کار ٹرینرز — کھارادر، کراچی کے دل میں، بجٹ میں۔",cta1:"ابھی شامل ہوں",cta2:"واٹس ایپ کریں",a1:"جم کے بارے میں",a2:"چین آف آئرن مین جم کھارادر، کراچی میں ایک جم اور فزیکل فٹنس سینٹر ہے جو بہترین ماحول، نئی مشینیں اور تجربہ کار ٹرینرز بجٹ میں فراہم کرتا ہے۔",a3:"بہترین ماحول",a4:"جدید، سیاہ انٹیریئر اور بہترین روشنی۔",a5:"نئی مشینیں",a6:"محفوظ اور مؤثر ورزش کے لیے نیا سامان۔",a7:"بجٹ میں",a8:"معیاری تربیت، مناسب قیمت پر۔",f1:"تربیتی سہولیات",f2:"نمونہ فہرست — حتمی سامان جم خود تصدیق کرے گا۔",s:"نمونہ",f3:"طاقت کا حصہ",f4:"بینچ، ریکس اور فری ویٹس۔",f5:"کارڈیو زون",f6:"اسٹیمنا اور چربی کم کرنے کے لیے مشینیں۔",f7:"مشین ٹریننگ",f8:"ہر پٹھے کے لیے مشینیں۔",f9:"پرسنل ٹریننگ",f10:"ٹرینر کے ساتھ ون ٹو ون کوچنگ۔",t1:"ہمارے ٹرینرز",t2:"جم تجربہ کار ٹرینرز فراہم کرتا ہے۔ نام اور تصاویر تصدیق کے بعد شامل کی جائیں گی۔",ph:"عارضی",t3:"ٹرینر کا نام",t4:"مہارت کی تصدیق باقی ہے۔",p1:"رکنیت کے پلانز",p2:"صرف نمائش کے لیے نمونہ قیمتیں۔ اصل فیس جم فراہم کرے گا۔",sp:"نمونہ قیمت",p3:"ماہانہ",p4:"ایک ماہ کے لیے مکمل رسائی۔",p5:"سہ ماہی",p6:"تین ماہ کی رسائی۔",p7:"پرسنل ٹریننگ",p8:"ٹرینر فیس اضافی۔",p9:"0,000 والی رقوم عارضی ہیں، اصل قیمتیں نہیں۔",ti1:"جم کے اوقات",ti2:"سرکاری اوقات ابھی فراہم نہیں کیے گئے۔ نیچے ٹیبل صرف نمونہ ہے۔",ti3:"پیر – ہفتہ",ti4:"اتوار",j1:"رکنیت کی رجسٹریشن",j2:"ڈیمو فارم۔ کچھ بھی بھیجا یا محفوظ نہیں ہوتا۔",j3:"پورا نام",j4:"موبائل نمبر",j5:"پلان",j6:"پلان منتخب کریں",j7:"فٹنس ہدف",g1:"پٹھے بنانا",g2:"وزن کم کرنا",g3:"عمومی فٹنس",j8:"میں سمجھتا ہوں کہ یہ ڈیمو فارم ہے۔",j9:"جمع کریں (ڈیمو)",j10:"✔ صرف ڈیمو: فارم درست ہے۔ کوئی ڈیٹا نہیں بھیجا گیا۔",c1:"رابطہ اور مقام",c2:"پتہ",c3:"کھارادر، اسپائسی ولا ریسٹورنٹ، بخاری شاہ مزار کے قریب، کراچی 74100، پاکستان",c4:"گوگل میپس میں کھولیں",ft:"ویب سائٹ ڈیمو – لائیو نہیں۔",e1:"براہ کرم اپنا نام درج کریں۔",e2:"درست پاکستانی موبائل نمبر درج کریں۔",e3:"پلان منتخب کریں۔",e4:"براہ کرم تصدیق کریں۔"}};
+const E={e1:"Please enter your name (min. 2 characters).",e2:"Enter a valid Pakistani mobile number, e.g. 0312 2174270.",e3:"Please select a plan.",e4:"Please confirm to continue."};
+document.querySelectorAll('[data-i18n]').forEach(e=>T.en[e.dataset.i18n]=e.innerHTML);
+let L='en';
+function setL(l){L=l;document.body.classList.toggle('ur',l=='ur');document.documentElement.lang=l;document.documentElement.dir=l=='ur'?'rtl':'ltr';
+document.querySelectorAll('[data-i18n]').forEach(e=>{const v=T[l][e.dataset.i18n];if(v)e.innerHTML=v});
+document.getElementById('lang').textContent=l=='en'?'اردو':'English';}
+const msg=k=>L=='ur'?T.ur[k]:E[k];
+lang.onclick=()=>setL(L=='en'?'ur':'en');
+bg.onclick=()=>menu.classList.toggle('open');
+menu.onclick=()=>menu.classList.remove('open');
+const io=new IntersectionObserver(a=>a.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+f.onsubmit=ev=>{ev.preventDefault();ok.style.display='none';let g=true;
+const set=(id,k,bad)=>{document.getElementById(id).textContent=bad?msg(k):'';if(bad)g=false};
+set('e1','e1',nm.value.trim().length<2);
+set('e2','e2',!/^(\+92|0092|0)?3\d{9}$/.test(ph.value.replace(/[\s-]/g,'')));
+set('e3','e3',!pl.value&&pl.selectedIndex<1);
+set('e4','e4',!ck.checked);
+if(g){ok.style.display='block';f.reset()}};
